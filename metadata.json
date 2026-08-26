@@ -1,0 +1,6 @@
+{
+  "name": "Personal AI Voice Assistant",
+  "description": "Personal AI voice assistant to talk with, brainstorm, organize daily personal work, and solve problems with instant audio voice responses in Hindi, Hinglish, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
